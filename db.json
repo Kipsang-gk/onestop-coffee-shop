@@ -1,0 +1,12 @@
+{
+  "coffees": [
+    {
+      "name": "Arabica Blend",
+      "description": "Smoth coffee",
+      "origin": "Kenya, Kericho County",
+      "price": 800,
+      "category": "Accessories",
+      "id": 1
+    }
+  ]
+}

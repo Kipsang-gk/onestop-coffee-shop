@@ -38,8 +38,11 @@ export function CoffeeProvider({ children }) {
     try {
       const coffees = await coffeeApi.getAll();
       dispatch({ type: 'LOAD_SUCCESS', payload: coffees });
-    } catch {
-      dispatch({ type: 'LOAD_ERROR', payload: 'Could not load the coffee catalogue.' });
+    } catch (error) {
+      dispatch({
+        type: 'LOAD_ERROR',
+        payload: error instanceof Error ? error.message : 'Could not load the coffee catalogue.'
+      });
     }
   }, []);
 
